@@ -250,4 +250,3 @@ docker run -p 5000:5000 groweasy-backend
 ## Author
 
 Aparna Peravali
-Submitted for the GrowEasy Software Developer (Full-Time) Assignment
